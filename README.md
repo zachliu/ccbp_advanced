@@ -12,18 +12,59 @@ Builder 6.0, OpenGL, and the VCL framework on Windows.
 
 ---
 
+## Background — CCBP
+
+This project was originally developed as part of the **CCBP (A Course in
+Calculus-Computer-Based Physics)** teaching system at **Huazhong University of
+Science and Technology (HUST)**.
+
+CCBP was a physics education reform framework created by **[Professor Li Yuanjie
+(李元杰)](https://baike.baidu.com/item/%E6%9D%8E%E5%85%83%E6%9D%B0/4412735)**
+of HUST, proposed in 1997 and published as a two-volume textbook
+([*大学物理CCBP教程*](https://www.dushu.com/book/14023105/), Hubei Science and
+Technology Press, July 2000). The system integrated digital computation,
+three-dimensional visualization and simulation, and traditional calculus-based
+physics instruction — using computer programs to make abstract classical and
+quantum phenomena visible and intuitive for science and engineering students.
+
+The CCBP system was adopted at over 40 universities across China. Professor Li
+was invited to present it at institutions including Tsinghua University and
+Peking University, and received the National First Hundred Outstanding Teaching
+Masters Award for this work. The original simulations were written in C/C++ for
+DOS/Windows using Borland's BGI graphics and Turbo C 2.0; the `CCBP/` directory
+in this project contains the **TOpenGLAPPanel** component — a custom VCL/OpenGL
+panel from the AP.Soft library that was distributed as part of the CCBP toolkit.
+
+After Professor Li left HUST in 2004, the CCBP program gradually faded as its
+underlying technology became obsolete. The textbooks are now
+[out of print](https://product.dangdang.com/8739282.html).
+
+**References:**
+
+- [李元杰 — Baidu Baike biography](https://baike.baidu.com/item/%E6%9D%8E%E5%85%83%E6%9D%B0/4412735)
+- [大学物理CCBP教程 — Dushu.com book details](https://www.dushu.com/book/14023105/)
+- [大学物理CCBP教程 — Douban book entry](https://book.douban.com/subject/1634403/)
+- [大学物理CCBP教程 — Dangdang listing (sold out)](https://product.dangdang.com/8739282.html)
+- [大学物理CCBP体系的研究与实践 — Doc88](https://www.doc88.com/p-770473583405.html)
+- [Li Yuanjie profile — EneTedu online education platform](https://onlinenew.enetedu.com/dlutci/Course/TeacherDetail?tid=421)
+- [Li Yuanjie at SUSTech — Science Net news (2011)](https://news.sciencenet.cn/htmlnews/2011/8/250475.shtm)
+- [用Python学普通物理 — Zhihu column adapting CCBP to Python](https://zhuanlan.zhihu.com/p/601325261)
+
+---
+
 ## Table of Contents
 
-1. [Building and Running](#building-and-running)
-2. [Dependencies](#dependencies)
-3. [Controls](#controls)
-4. [Project Structure](#project-structure)
-5. [How the Port Was Done](#how-the-port-was-done)
-6. [Physics](#physics)
-7. [Architecture Comparison](#architecture-comparison)
-8. [Original Project Files](#original-project-files)
-9. [Known Differences from the Original](#known-differences-from-the-original)
-10. [Performance Notes](#performance-notes)
+1. [Background — CCBP](#background--ccbp)
+2. [Building and Running](#building-and-running)
+3. [Dependencies](#dependencies)
+4. [Controls](#controls)
+5. [Project Structure](#project-structure)
+6. [How the Port Was Done](#how-the-port-was-done)
+7. [Physics](#physics)
+8. [Architecture Comparison](#architecture-comparison)
+9. [Original Project Files](#original-project-files)
+10. [Known Differences from the Original](#known-differences-from-the-original)
+11. [Performance Notes](#performance-notes)
 
 ---
 
