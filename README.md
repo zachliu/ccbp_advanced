@@ -12,6 +12,22 @@ Builder 6.0, OpenGL, and the VCL framework on Windows.
 
 ---
 
+## Table of Contents
+
+1. [Background — CCBP](#background--ccbp)
+2. [Building and Running](#building-and-running)
+3. [Dependencies](#dependencies)
+4. [Controls](#controls)
+5. [Project Structure](#project-structure)
+6. [How the Port Was Done](#how-the-port-was-done)
+7. [Physics](#physics)
+8. [Architecture Comparison](#architecture-comparison)
+9. [Original Project Files](#original-project-files)
+10. [Known Differences from the Original](#known-differences-from-the-original)
+11. [Performance Notes](#performance-notes)
+
+---
+
 ## Background — CCBP
 
 This project was originally developed as part of the **CCBP (A Course in
@@ -49,22 +65,6 @@ underlying technology became obsolete. The textbooks are now
 - [Li Yuanjie profile — EneTedu online education platform](https://onlinenew.enetedu.com/dlutci/Course/TeacherDetail?tid=421)
 - [Li Yuanjie at SUSTech — Science Net news (2011)](https://news.sciencenet.cn/htmlnews/2011/8/250475.shtm)
 - [用Python学普通物理 — Zhihu column adapting CCBP to Python](https://zhuanlan.zhihu.com/p/601325261)
-
----
-
-## Table of Contents
-
-1. [Background — CCBP](#background--ccbp)
-2. [Building and Running](#building-and-running)
-3. [Dependencies](#dependencies)
-4. [Controls](#controls)
-5. [Project Structure](#project-structure)
-6. [How the Port Was Done](#how-the-port-was-done)
-7. [Physics](#physics)
-8. [Architecture Comparison](#architecture-comparison)
-9. [Original Project Files](#original-project-files)
-10. [Known Differences from the Original](#known-differences-from-the-original)
-11. [Performance Notes](#performance-notes)
 
 ---
 
