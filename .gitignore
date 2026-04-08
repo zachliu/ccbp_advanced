@@ -1,0 +1,16 @@
+# Build output
+build/
+
+# Dear ImGui runtime state
+imgui.ini
+
+# LibreOffice lock files
+.~lock.*
+
+# Claude Code local settings
+.claude/
+
+# Editor swap/backup files
+*.swp
+*.swo
+*~

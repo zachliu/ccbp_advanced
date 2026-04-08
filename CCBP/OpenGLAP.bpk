@@ -1,0 +1,171 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<!-- C++Builder XML Project -->
+<PROJECT>
+  <MACROS>
+    <VERSION value="BCB.06.00"/>
+    <PROJECT value="e:\OpenGL\TGlPanel_6\OpenGLAP.bpl"/>
+    <OBJFILES value="OpenGLAP.obj TOpenGLAPPanel.obj"/>
+    <RESFILES value="OpenGLAP.res"/>
+    <IDLFILES value=""/>
+    <DEFFILE value=""/>
+    <RESDEPEN value="$(RESFILES)"/>
+    <LIBFILES value=""/>
+    <LIBRARIES value=""/>
+    <SPARELIBS value="rtl.lib vcl.lib"/>
+    <PACKAGES value="rtl.bpi vcl.bpi"/>
+    <PATHCPP value=".;"/>
+    <PATHPAS value=".;"/>
+    <PATHRC value=".;"/>
+    <PATHASM value=".;"/>
+    <DEBUGLIBPATH value="$(BCB)\lib\debug"/>
+    <RELEASELIBPATH value="$(BCB)\lib\release"/>
+    <LINKER value="ilink32"/>
+    <USERDEFINES value="_DEBUG"/>
+    <SYSDEFINES value="NO_STRICT;USEPACKAGES"/>
+    <MAINSOURCE value="OpenGLAP.cpp"/>
+    <INCLUDEPATH value="$(BCB)\include;$(BCB)\include\vcl"/>
+    <LIBPATH value="$(BCB)\lib\obj;$(BCB)\lib"/>
+    <WARNINGS value="-w-par"/>
+    <WARNOPTSTR value=""/>
+    <OTHERFILES value=""/>
+  </MACROS>
+  <OPTIONS>
+    <CFLAG1 value="-Od -H=c:\borland\CBUILD~2\lib\vcl60.csm -Hc -Q -Vx -Ve -X- -a8 -5 -b -k 
+      -y -v -vi- -c -tWM"/>
+    <PFLAGS value="-$Y+ -$W -$O- -$A8 -v -JPHNE -M"/>
+    <RFLAGS value=""/>
+    <AFLAGS value="/mx /w2 /zi"/>
+    <LFLAGS value="-le:\OpenGL\TGlPanel_6 -D&quot;OpenGL API Viewport&quot; -aa -Tpp -x -Gn -Gl -Gi -v"/>
+    <OTHERFILES value=""/>
+  </OPTIONS>
+  <LINKER>
+    <ALLOBJ value="c0pkg32.obj $(PACKAGES) sysinit.obj $(OBJFILES)"/>
+    <ALLRES value="$(RESFILES)"/>
+    <ALLLIB value="$(LIBFILES) $(LIBRARIES) import32.lib cp32mt.lib"/>
+    <OTHERFILES value=""/>
+  </LINKER>
+  <FILELIST>
+      <FILE FILENAME="OpenGLAP.cpp" FORMNAME="" UNITNAME="OpenGLAP" CONTAINERID="CCompiler" DESIGNCLASS="" LOCALCOMMAND=""/>
+      <FILE FILENAME="OpenGLAP.res" FORMNAME="" UNITNAME="OpenGLAP" CONTAINERID="ResTool" DESIGNCLASS="" LOCALCOMMAND=""/>
+      <FILE FILENAME="TOpenGLAPPanel.cpp" FORMNAME="" UNITNAME="TOpenGLAPPanel" CONTAINERID="CCompiler" DESIGNCLASS="" LOCALCOMMAND=""/>
+      <FILE FILENAME="E:\SvSAP\FieldControl\rtl.bpi" FORMNAME="" UNITNAME="rtl" CONTAINERID="BPITool" DESIGNCLASS="" LOCALCOMMAND=""/>
+      <FILE FILENAME="E:\SvSAP\FieldControl\vcl.bpi" FORMNAME="" UNITNAME="vcl" CONTAINERID="BPITool" DESIGNCLASS="" LOCALCOMMAND=""/>
+  </FILELIST>
+  <BUILDTOOLS>
+  </BUILDTOOLS>
+
+  <IDEOPTIONS>
+[Version Info]
+IncludeVerInfo=1
+AutoIncBuild=1
+MajorVer=1
+MinorVer=0
+Release=6
+Build=108
+Debug=0
+PreRelease=1
+Special=0
+Private=0
+DLL=0
+Locale=1030
+CodePage=1252
+
+[Version Info Keys]
+CompanyName=Ap.Soft
+FileDescription=OpenGL Component
+FileVersion=1.0.6.108
+InternalName=
+LegalCopyright=
+LegalTrademarks=
+OriginalFilename=
+ProductName=APOpenGLPanel
+ProductVersion=1.0.0.0
+Comments=
+
+[Excluded Packages]
+c:\borland\cbuilder6\Bin\dclite60.bpl=Borland Integrated Translation Environment
+
+[HistoryLists\hlIncludePath]
+Count=4
+Item0=$(BCB)\include;$(BCB)\include\vcl
+Item1=C:\Develop\Projects\opengleks\TOpenGLAP;$(BCB)\include;$(BCB)\include\vcl
+Item2=..\..\Projects\opengleks\TOpenGLAP;$(BCB)\include;$(BCB)\include\vcl
+Item3=c:\borland\Projects\opengleks\TOpenGLAP;$(BCB)\include;$(BCB)\include\vcl
+
+[HistoryLists\hlLibraryPath]
+Count=4
+Item0=$(BCB)\lib\obj;$(BCB)\lib
+Item1=C:\Develop\Projects\opengleks\TOpenGLAP;$(BCB)\lib\obj;$(BCB)\lib
+Item2=..\..\Projects\opengleks\TOpenGLAP;$(BCB)\lib\obj;$(BCB)\lib
+Item3=c:\borland\Projects\opengleks\TOpenGLAP;$(BCB)\lib\obj;$(BCB)\lib
+
+[HistoryLists\hlDebugSourcePath]
+Count=3
+Item0=e:\OpenGL\TGlPanel_6\
+Item1=E:\OpenGL\TGlPanel
+Item2=$(BCB)\source\vcl
+
+[HistoryLists\hlConditionals]
+Count=1
+Item0=_DEBUG
+
+[HistoryLists\hlIntOutputDir]
+Count=1
+Item0=E:\OpenGL\TGlPanel
+
+[HistoryLists\hlFinalOutputDir]
+Count=7
+Item0=e:\OpenGL\TGlPanel_6\
+Item1=E:\OpenGL\TGlPanel\
+Item2=E:\OpenGL\TGlPanel
+Item3=d:\cbuilder5\lib\
+Item4=$(BCB)\lib
+Item5=C:\Borland\CBuilder5\Lib\
+Item6=c:\borland\Projects\opengleks\TOpenGLAP[HistoryLists\hIBPIOutputDir]
+
+[HistoryLists\hIBPIOutputDir]
+Count=12
+Item0=e:\OpenGL\TGlPanel_6
+Item1=e:\OpenGL\TGlPanel_6\
+Item2=E:\OpenGL\TGlPanel\
+Item3=E:\OpenGL\TGlPanel
+Item4=$(BCB)\lib
+Item5=C:\Borland\CBuilder5\Lib\
+Item6=C:\Borland\CBuilder5\Lib
+Item7=C:\Develop\Projects\opengleks\TOpenGLAP\
+Item8=C:\Develop\Projects\opengleks\TOpenGLAP
+Item9=c:\borland\Projects\opengleks\TOpenGLAPItem1=c:\borland\Projects\opengleks\TOpenGLAPItem1=c:\borland\Projects\opengleks\TOpenGLAP[Debugging]
+Item10=
+Item11=
+
+[Debugging]
+DebugSourceDirs=e:\OpenGL\TGlPanel_6\
+
+[Parameters]
+RunParams=
+Launcher=
+UseLauncher=0
+DebugCWD=
+HostApplication=e:\RinasWeld\rw.exe
+RemoteHost=
+RemotePath=
+RemoteLauncher=
+RemoteCWD=
+RemoteDebug=0
+
+[Compiler]
+ShowInfoMsgs=0
+LinkDebugVcl=0
+LinkCGLIB=0
+
+[Language]
+ActiveLang=
+ProjectLang=
+RootDir=
+
+[Linker]
+LibPrefix=
+LibSuffix=
+LibVersion=
+  </IDEOPTIONS>
+</PROJECT>
